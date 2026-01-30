@@ -34,6 +34,7 @@ int main()
 		/* Issue #5: Test for the EOF */
 		if( ch=='\n' || ch==EOF )
 			break;
+		index++;
 	}
 	*(buffer+index) = '\0';		/* cap the string */
 
